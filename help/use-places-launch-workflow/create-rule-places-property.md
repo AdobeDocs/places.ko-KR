@@ -2,7 +2,7 @@
 title: Places Service 속성에 대한 규칙 만들기
 description: 위치 SDK은 현재 위치를 추적하고, 현재 위치 주변에 구성된 POI를 모니터링하고, 이러한 POI에 대한 시작 및 종료 이벤트를 추적합니다.
 exl-id: dd5aa7ac-55f9-44dc-8632-e483ef3b91a0
-TQID: https://experienceleague.adobe.com/jyGVmk-oKX6-5vxZBx6Mz-QF8SBYxAWssvAxJ0QLYWQ
+TQID: 'https://experienceleague.adobe.com/jyGVmk-oKX6-5vxZBx6Mz-QF8SBYxAWssvAxJ0QLYWQ'
 product_v2:
   - id: d0a3eab4-7b10-4d96-a71e-6c0f8e7b7c87
     internal-label: CX Enterprise
@@ -12,18 +12,18 @@ product_v2:
     internal-label: Experience Platform
 feature_v2:
   - id: e08599ea-8888-4294-ba74-3ba0a7762a46
-    internal-label: Data collection
-subfeature_v2:
+    internal-label: Data collection tags
   - id: d2a6cbf4-df32-480f-909e-b42f66dcb9f0
     internal-label: Places
+subfeature_v2:
   - id: f9a2105e-7a47-4e85-9193-31a519a2cb83
-    internal-label: Data elements
+    internal-label: Data collection tags data elements
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: d8704da9c84a066f72471421290d4b46c65f41e1
+source-git-commit: 1b8be32cf474f0f65c484158870ece14f7c75ecd
 workflow-type: tm+mt
 source-wordcount: '939'
 ht-degree: 12%
@@ -73,7 +73,7 @@ ht-degree: 12%
 
 >[!CAUTION]
 >
->이 예에서는 사용자가 미국의 모든 커피숍에 대한 POI 라이브러리를 생성한 것으로 가정합니다. POI 및 라이브러리 만들기에 대한 자세한 내용은 [여러 라이브러리 관리](https://experienceleague.adobe.com/docs/places/using/poi-mgmt-ui/manage-libraries-in-the-places-ui.html?lang=ko)에서 [POI 만들기](/help/poi-mgmt-ui/create-a-poi-ui.md) 및 *라이브러리 만들기*&#x200B;를 참조하십시오.
+>이 예에서는 사용자가 미국의 모든 커피숍에 대한 POI 라이브러리를 생성한 것으로 가정합니다. POI 및 라이브러리 만들기에 대한 자세한 내용은 [여러 라이브러리 관리](https://experienceleague.adobe.com/docs/places/using/poi-mgmt-ui/manage-libraries-in-the-places-ui.html)에서 [POI 만들기](/help/poi-mgmt-ui/create-a-poi-ui.md) 및 *라이브러리 만들기*&#x200B;를 참조하십시오.
 
 다음 절차는 San Francisco에서 커피숍에 들어갈 때 Slack으로 다시 게시물을 전송하는 규칙을 만드는 방법의 예입니다.
 
@@ -143,7 +143,7 @@ Experience Platform Launch에서 데이터 요소를 만들려면 다음을 수�
 
 ### 규칙 게시
 
-1. 규칙을 활성화하려면 게시해야 합니다. Experience Platform Launch에서 규칙을 게시하는 방법에 대한 자세한 내용은 [게시](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/overview.html?lang=ko)를 참조하십시오.
+1. 규칙을 활성화하려면 게시해야 합니다. Experience Platform Launch에서 규칙을 게시하는 방법에 대한 자세한 내용은 [게시](https://experienceleague.adobe.com/docs/experience-platform/tags/publish/overview.html)를 참조하십시오.
 
 ### 시작 및 종료 이상의 사고
 
